@@ -1,3 +1,21 @@
+## BASIC RAG PROJECT
+
+1. Create our knowledge base (some .txt files)
+2. Document loading
+3. Chunking
+4. Create Embeddings
+5. Store the embeddings into the vector Db
+6. Create Query
+7. Create Embeddings
+8. Retrive relevant chunks from vector Db
+9. Pass the chunks and query into LLM
+10. Generate the final response for our query 
+
+
+
+
+
+
 1. Setup the Qdrant Account
 2. create a cluster
 3. Setup the project - empty project
