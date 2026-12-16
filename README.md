@@ -8,8 +8,23 @@
 6. Create Query
 7. Create Embeddings
 8. Retrive relevant chunks from vector Db
-9. Pass the chunks and query into LLM
-10. Generate the final response for our query 
+9. Retrive relevant chunks with BM25 (keyword search)
+10. Merge both results using RRF (Reciprocal Rank Fusion)
+11. Pass the chunks and query into LLM
+12. Generate the final response for our query 
+
+
+## HYBRID SEARCH (BM25 + RRF)
+
+- Vector search finds chunks with similar meaning, BM25 finds chunks that have the exact words of the query
+- RRF merges both lists: every chunk gets 1 / (60 + rank) from each list it shows up in, then we sort by total score and keep the top 3
+- Chunks are matched by file + paragraph index, because vector ids (UUID) and BM25 ids are different
+
+
+## RUN
+
+1. npm run rag - index sam.txt, musk.txt and dario.txt into Qdrant
+2. npm run rag:query - ask the question and get the answer
 
 
 
